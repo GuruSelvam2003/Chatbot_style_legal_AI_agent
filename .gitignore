@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+data/chroma/
+data/conversations.json
+data/outcomes.json
+.pytest_cache/
+.claude/
